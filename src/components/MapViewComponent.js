@@ -1,7 +1,6 @@
 import React, { useEffect, useMemo, useRef } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import MapView, { Marker, Polyline, PROVIDER_GOOGLE } from 'react-native-maps';
-import * as Icons from 'react-native-heroicons/solid';
 
 const LATITUDE_DELTA = 0.05;
 const LONGITUDE_DELTA = 0.05;
@@ -80,7 +79,8 @@ const MapViewComponent = ({
           (dest, index) =>
             dest.location && (
               <Marker
-                key={dest.id}
+                key={`${dest.id}-${index + 1}`}
+                identifier={`stop-${dest.id}-${index + 1}`}
                 coordinate={dest.location}
                 title={`Stop ${index + 1}`}
                 description={dest.address}
