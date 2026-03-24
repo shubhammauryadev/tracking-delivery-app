@@ -1,0 +1,16 @@
+{
+  "name": "driver-delivery-functions",
+  "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "seed:delivery": "node seedDelivery.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.4.0",
+    "firebase-tools": "^15.11.0"
+  }
+}

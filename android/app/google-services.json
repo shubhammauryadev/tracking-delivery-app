@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "83030584813",
+    "project_id": "trackingapp-6e233",
+    "storage_bucket": "trackingapp-6e233.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:83030584813:android:9f3226acff08601fffcbe4",
+        "android_client_info": {
+          "package_name": "com.driverdelivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdWG5rOxZXVmlb90WzPl5toT_Ho1_6-XY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
